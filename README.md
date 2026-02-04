@@ -58,6 +58,3 @@ The dataset used in this project contains governance-related information includi
 ---
 
 
----
-
-⭐ If you found this project useful, please consider giving it a star!
